@@ -1,0 +1,11 @@
+*~
+**/.DS_Store
+.ipynb_checkpoints
+.vscode
+*.html
+*.pyc
+geckodriver.log
+
+# Output files
+output.jl
+start_urls.txt
