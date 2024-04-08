@@ -67,11 +67,6 @@ Note: I excluded 'short_description', 'long_description', 'cb_url', and 'linkedi
 | 439        | Coinbase     | Buy, sell, and manage cryptocurrencies.   | S12   | Public   | ['Crypto / Web3']                                         | San Francisco | US      | 2012         | 1            | ['Brian Armstrong']                                  | 6112      | <https://www.coinbase.com> |   |
 | 531        | DoorDash     | Restaurant delivery.                      | S13   | Public   | ['E-commerce', 'Marketplace']                             | San Francisco | US      | 2013         | 3            | ['Andy Fang', 'Stanley Tang', 'Tony Xu']             | 8600      | <http://doordash.com>      |   |
 
-## Meta
 
-Author: Miguel Corral Jr.  
-Email: <corraljrmiguel@gmail.com>  
-LinkedIn: <https://www.linkedin.com/in/imiguel>  
-GitHub: <https://github.com/corralm>
 
 Distributed under the MIT license. See [LICENSE](./LICENSE) for more information.
